@@ -6,6 +6,7 @@
 |--------------|-------|
 | url          | https://solidweb.me |
 | register     | https://solidweb.me/.account/login/password/register/ |
+| type         | Community Solid Server |
 | login        | https://solidweb.me/.account/login/password/ |
 | version      | 7.2.0 |
 | mashlib      | 2.2.2 |
